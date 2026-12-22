@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Stephanie Schlosser</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #000;
+      color: #fff;
+      font-family: Arial, Helvetica, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .cartao { text-align: center; padding: 40px 20px; }
+    .foto-moldura {
+      width: 148px;
+      height: 140px;
+      margin: 0 auto;
+      filter: drop-shadow(14px 14px 10px rgba(0, 0, 0, 0.3));
+    }
+    .foto-recorte {
+      width: 270px;
+      height: 256px;
+      transform: scale(0.547);
+      transform-origin: 0 0;
+      overflow: hidden;
+      clip-path: path("M 250.9 76.7 C 239.8 51.3 224 25.9 198.6 12.7 C 196.2 11.6 193.8 10.4 191.3 9.5 C 179.2 4.2 166.5 1.3 153.3 0.8 C 151.5 0.5 149.6 0.3 147.6 0.1 C 135.1 -0.8 123.8 1.8 113.4 6.6 C 94.5 12.5 76 21.8 60.4 33.4 C 40 48.7 23.1 68.5 13 92.1 C 7 106 3.6 120.6 1.8 135.7 C -0.1 151.3 -1.2 167.6 2.2 183 C 8.2 209.7 30.3 231.1 54.3 242.6 C 79.5 254.7 107.7 258.3 135.3 254.7 C 164.5 250.8 192.3 239.2 217.3 223.6 C 239.8 209.6 261.5 190.6 267.7 163.7 C 274.6 133.7 262.8 103.7 250.9 76.7 Z");
+    }
+    .foto-recorte img {
+      display: block;
+      width: 276px;
+      height: 276px;
+      margin: -7px 0 0 -4px;
+      transform: rotate(-1.4deg);
+    }
+    h1 { font-size: 22px; font-weight: 900; margin: 16px 0 4px; }
+    .subtitulo { font-size: 16px; margin: 0 0 16px; }
+    .botao {
+      display: flex;
+      align-items: center;
+      width: 238px;
+      height: 56px;
+      margin: 12px auto 0;
+      padding: 0 16px;
+      border: 1px solid #fff;
+      border-radius: 12px;
+      color: #fff;
+      text-decoration: none;
+      font-size: 15px;
+      transition: background 0.2s, color 0.2s;
+    }
+    .botao i { font-size: 24px; width: 28px; }
+    .botao span { flex: 1; text-align: center; margin-right: 28px; }
+    .botao:hover { background: #fff; color: #000; }
+  </style>
+</head>
+<body>
+
+  <div class="cartao">
+    <div class="foto-moldura">
+      <div class="foto-recorte">
+        <img src="imagens/perfil.jpeg" alt="Foto de Stephanie Schlosser">
+      </div>
+    </div>
+    <h1>Stephanie Schlosser</h1>
+    <p class="subtitulo">QA Engineer | Applied AI</p>
+
+    <a class="botao" href="https://wa.me/5548984749914" target="_blank">
+      <i class="fa-brands fa-whatsapp"></i><span>WhatsApp</span>
+    </a>
+    <a class="botao" href="mailto:schlossertefa@hotmail.com">
+      <i class="fa-regular fa-envelope"></i><span>E-mail</span>
+    </a>
+    <a class="botao" href="https://linkedin.com/in/schlossertefa" target="_blank">
+      <i class="fa-brands fa-linkedin"></i><span>LinkedIn</span>
+    </a>
+    <a class="botao" href="https://github.com/schlossertefa" target="_blank">
+      <i class="fa-brands fa-github"></i><span>GitHub</span>
+    </a>
+  </div>
+
+</body>
+</html>
